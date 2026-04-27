@@ -1,0 +1,217 @@
+
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>一軒家 vs マンション 比較表 (犬山・鵜沼版)</title>
+    <style>
+        :root {
+            --bg-color: #f8fafc;
+            --card-bg: #ffffff;
+            --text-main: #1e293b;
+            --text-sub: #64748b;
+            --accent: #3b82f6;
+            --success: #10b981;
+            --warning: #f59e0b;
+            --border: #e2e8f0;
+        }
+
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+            background-color: var(--bg-color);
+            color: var(--text-main);
+            line-height: 1.6;
+            margin: 0;
+            padding: 15px;
+            font-size: 14px;
+        }
+
+        .container {
+            max-width: 600px;
+            margin: 0 auto;
+        }
+
+        header {
+            text-align: center;
+            margin-bottom: 20px;
+        }
+
+        h1 {
+            font-size: 18px;
+            margin-bottom: 5px;
+            color: var(--text-main);
+        }
+
+        .subtitle {
+            font-size: 12px;
+            color: var(--text-sub);
+        }
+
+        .card {
+            background: var(--card-bg);
+            border-radius: 12px;
+            box-shadow: 0 1px 3px rgba(0,0,0,0.1);
+            padding: 15px;
+            margin-bottom: 15px;
+            border: 1px solid var(--border);
+        }
+
+        .badge {
+            display: inline-block;
+            padding: 2px 8px;
+            border-radius: 4px;
+            font-size: 10px;
+            font-weight: bold;
+            text-transform: uppercase;
+            margin-bottom: 10px;
+        }
+
+        .badge-recommend {
+            background-color: #dcfce7;
+            color: #166534;
+        }
+
+        .section-title {
+            font-size: 15px;
+            font-weight: bold;
+            margin-bottom: 12px;
+            border-left: 4px solid var(--accent);
+            padding-left: 8px;
+        }
+
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            font-size: 13px;
+        }
+
+        th, td {
+            text-align: left;
+            padding: 10px 5px;
+            border-bottom: 1px solid var(--border);
+        }
+
+        th {
+            color: var(--text-sub);
+            font-weight: normal;
+            width: 30%;
+        }
+
+        .col-house {
+            color: var(--success);
+            font-weight: bold;
+            width: 35%;
+        }
+
+        .col-mansion {
+            color: var(--text-main);
+            width: 35%;
+        }
+
+        .highlight-box {
+            background: #eff6ff;
+            border: 1px solid #bfdbfe;
+            border-radius: 8px;
+            padding: 12px;
+            margin-top: 10px;
+        }
+
+        .cost-val {
+            font-size: 16px;
+            font-weight: bold;
+            color: #ef4444;
+        }
+
+        footer {
+            text-align: center;
+            font-size: 11px;
+            color: var(--text-sub);
+            margin-top: 30px;
+        }
+
+        @media (max-width: 400px) {
+            body { padding: 10px; }
+            th, td { font-size: 12px; }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>物件スペック比較ポータル</h1>
+            <p class="subtitle">対象エリア: 犬山・鵜沼周辺 / 予算: 2,700万円以下</p>
+        </header>
+
+        <div class="card">
+            <span class="badge badge-recommend">推奨構成: 新築一軒家</span>
+            <div class="section-title">主要パラメータ比較</div>
+            <table>
+                <thead>
+                    <tr>
+                        <th>項目</th>
+                        <th class="col-house">一軒家</th>
+                        <th class="col-mansion">マンション</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>初期費用</td>
+                        <td class="col-house">2,300万〜</td>
+                        <td class="col-mansion">2,500万〜</td>
+                    </tr>
+                    <tr>
+                        <td>月間固定費</td>
+                        <td class="col-house">0円</td>
+                        <td class="col-mansion">2.5〜4万円</td>
+                    </tr>
+                    <tr>
+                        <td>専有面積</td>
+                        <td class="col-house">95㎡〜</td>
+                        <td class="col-mansion">65〜75㎡</td>
+                    </tr>
+                    <tr>
+                        <td>駐車場</td>
+                        <td class="col-house">無料(2-3台)</td>
+                        <td class="col-mansion">有料(月額)</td>
+                    </tr>
+                    <tr>
+                        <td>騒音耐性</td>
+                        <td class="col-house">高(独立型)</td>
+                        <td class="col-mansion">中(共有壁)</td>
+                    </tr>
+                    <tr>
+                        <td>資産形態</td>
+                        <td class="col-house">土地所有</td>
+                        <td class="col-mansion">区分所有</td>
+                    </tr>
+                </tbody>
+            </table>
+        </div>
+
+        <div class="card">
+            <div class="section-title">30年間のOpex（運用コスト）差分</div>
+            <p style="margin-bottom: 5px;">マンション特有の管理費・積立金等の累積：</p>
+            <div class="highlight-box">
+                <span class="cost-val">約 1,080 万円</span>
+                <p style="font-size: 11px; margin-top: 5px; color: var(--text-sub);">
+                    ※月額3万円（管理費・修繕積立金・駐車場代）で算出。一軒家はこの予算を将来のリフォームや資産運用に回せます。
+                </p>
+            </div>
+        </div>
+
+        <div class="card">
+            <div class="section-title">事務作業用チェックメモ</div>
+            <ul style="padding-left: 20px; font-size: 13px;">
+                <li><strong>マンション：</strong> このエリアでは「築20年以上のレガシー」が多く、断熱・配管の技術負債リスクが高い。</li>
+                <li><strong>一軒家：</strong> 駐車場から玄関までのレイテンシ（距離）が短く、日々の買い出し効率が最大化される。</li>
+                <li><strong>結論：</strong> 本エリアでは一軒家が「低コスト・高スペック」の最適解。</li>
+            </ul>
+        </div>
+
+        <footer>
+            &copy; 2026 Home Purchase Project Manager
+        </footer>
+    </div>
+</body>
+</html>
